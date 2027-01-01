@@ -4,6 +4,12 @@
 
 **试玩地址**：https://leiyinghanguang.github.io/sacred-banner-web/
 
+## 网页版横屏操作
+
+扫罗南征和自定义战斗中，点屏幕上方的「界面」即可调整操作栏大小。触屏还可以单独调节摇杆与按键。两项都有小、中、大三档，与主菜单里的「设置」同步。调整时战斗暂停，点「完成」回到原来的战斗状态。
+
+小屏横向指挥时，点底部「兵牌」即可收起或展开兵牌。兵种多时可左右滑动。浏览器会记住大小和兵牌偏好。点「界面」中的「恢复默认」可重置，也可从这里返回主菜单。
+
 ## 0.12.11　扫罗征讨亚玛力
 
 [直接进入第一关](https://leiyinghanguang.github.io/sacred-banner-web/#saul)　·　[下载 Windows 版](https://github.com/leiyinghanguang/sacred-banner-releases/releases/tag/v0.12.11)
