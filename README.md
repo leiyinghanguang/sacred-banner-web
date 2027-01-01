@@ -4,7 +4,14 @@
 
 **试玩地址**：https://leiyinghanguang.github.io/sacred-banner-web/
 
-## 0.12.13　密集方阵与接敌冲锋
+## 0.12.14　世界军阵与五倍征募
+
+- 世界模式按 M 展开兵牌。单击选队，Ctrl 点选可增减兵牌，Shift 连选，双击定位。手机可点「多选」。点「全军」一起下令，各队仍保留自己的兵牌。选中后按 R 切换方阵，H 坚守，X 进攻，F 定位。也可右击指定目标，触屏直接轻点。
+- 步兵在前，射手在后，骑兵在侧翼。遇到桥梁和城门时让路通过，回到开阔地再整队。任一士兵进入攻击距离，同一兵牌中执行同一道军令的人会一起迎战。其他兵牌继续行军。
+- 世界模式每份原征募物资可招 5 人。快捷征募点击招 5 人，按住 Shift 点击招 25 人。按 F3 可选择 1、5、25、100 或 500 个单位，按实际入伍数量扣费。兵营、训练设施和军额要求仍然生效。
+- 世界模式、自定义战斗和扫罗南征的进攻目标也会升起军旗。对移动敌军下令后，旗帜跟随目标。
+
+## 自定义战斗与扫罗南征
 
 - 框选时，各兵牌用浅蓝数字实时显示松手后将选中的人数，未选中的队伍变暗。Shift 加选、Ctrl 反选也会同步预览，按 Esc 可取消。
 
@@ -24,7 +31,7 @@
 
 ## 0.12.11　扫罗征讨亚玛力
 
-[直接进入第一关](https://leiyinghanguang.github.io/sacred-banner-web/#saul)　·　[下载 Windows 版](https://github.com/leiyinghanguang/sacred-banner-releases/releases/tag/v0.12.13)
+[直接进入第一关](https://leiyinghanguang.github.io/sacred-banner-web/#saul)　·　[下载 Windows 版](https://github.com/leiyinghanguang/sacred-banner-releases/releases/tag/v0.12.14)
 
 《大卫王的传奇》从扫罗在提拉因点兵开始。进入「战役模式」，选择第一关「扫罗征讨亚玛力」。原来的伯利恒故事接在南征之后，以拉谷改为第二关，旧进度仍可继续。
 
