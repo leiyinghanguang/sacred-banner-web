@@ -1,0 +1,228 @@
+/* Sacred Banner polish layer: boot, title, HUD, onboarding, recovery. */
+
+#boot {
+  pointer-events: auto;
+  background:
+    radial-gradient(ellipse at 50% 38%, #2a2418 0%, #151c1d 46%, #0c1112 100%);
+}
+
+#boot b {
+  text-shadow: 0 8px 28px #000a, 0 0 24px #e6c58433;
+}
+
+#boot small {
+  color: #e8d3a4;
+  max-width: min(520px, 86vw);
+  text-align: center;
+  line-height: 1.55;
+}
+
+#boot progress {
+  width: min(360px, 72vw);
+  height: 8px;
+  margin-top: 22px;
+  appearance: none;
+  border: 1px solid #927548;
+  border-radius: 99px;
+  background: #0d1416;
+  overflow: hidden;
+}
+
+#boot progress::-webkit-progress-bar {
+  background: #0d1416;
+}
+
+#boot progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #8d6a32, #f0d089);
+}
+
+#boot progress::-moz-progress-bar {
+  background: linear-gradient(90deg, #8d6a32, #f0d089);
+}
+
+#boot p {
+  margin: 14px 0 0;
+  max-width: min(520px, 86vw);
+  color: #cbb892;
+  font: 13px/1.6 "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+#boot button {
+  margin-top: 16px;
+  min-height: 40px;
+  padding: 0 18px;
+  border: 1px solid #d9b779;
+  background: linear-gradient(105deg, #f6dfa6, #c39658);
+  color: #23190e;
+  font: 600 15px var(--serif, "Noto Serif SC", serif);
+  letter-spacing: 0.12em;
+}
+
+.sb-boot-meta {
+  margin-top: 10px;
+  color: #9f9278;
+  font: 12px/1.4 "Microsoft YaHei UI", sans-serif;
+  letter-spacing: 0.08em;
+}
+
+#sb-grade {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  background:
+    radial-gradient(ellipse at center, transparent 58%, #1a120c22 100%),
+    linear-gradient(180deg, #2a1c0c10, transparent 16%, transparent 84%, #120c0818);
+  mix-blend-mode: multiply;
+  opacity: 0.38;
+}
+
+body.sb-title #sb-grade,
+body.sb-modal #sb-grade {
+  opacity: 0.22;
+}
+
+#sb-help,
+#sb-look {
+  position: fixed;
+  z-index: 40;
+  pointer-events: auto;
+  border: 1px solid #c9ae7288;
+  background: #12191cf2;
+  color: #f3e3c6;
+  font: 600 12px/1 "Microsoft YaHei UI", sans-serif;
+  letter-spacing: 0.08em;
+  min-height: 32px;
+  padding: 0 12px;
+  box-shadow: 0 6px 18px #0006;
+}
+
+#sb-help {
+  left: 16px;
+  top: 92px;
+}
+
+#sb-look {
+  left: 16px;
+  top: 130px;
+}
+
+#sb-help:hover,
+#sb-look:hover,
+#sb-help:focus-visible,
+#sb-look:focus-visible {
+  color: #ffe3a2;
+  border-color: #f0d089;
+}
+
+#sb-guide,
+#sb-lost {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #070b0d99;
+  pointer-events: auto;
+}
+
+#sb-guide[hidden],
+#sb-lost[hidden],
+#sb-help[hidden],
+#sb-look[hidden] {
+  display: none;
+}
+
+.sb-card {
+  width: min(520px, 94vw);
+  padding: 26px 26px 20px;
+  border: 1px solid #927548;
+  border-radius: 6px;
+  background: linear-gradient(160deg, #212a2bfa, #131a1cfb);
+  color: #f7edd7;
+  box-shadow: 0 18px 48px #0008;
+}
+
+.sb-card h2 {
+  margin: 0 0 8px;
+  font: 700 26px/1.25 var(--serif, "Noto Serif SC", serif);
+  letter-spacing: 0.16em;
+  color: #f4dab2;
+}
+
+.sb-card p,
+.sb-card li {
+  color: #e6d7b8;
+  font: 14px/1.7 "Microsoft YaHei UI", sans-serif;
+}
+
+.sb-card ol {
+  margin: 12px 0 18px;
+  padding-left: 1.2em;
+}
+
+.sb-card .sb-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.sb-card button {
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid #c9ae7288;
+  color: #f3e3c6;
+  font: 600 14px var(--serif, "Noto Serif SC", serif);
+  letter-spacing: 0.1em;
+}
+
+.sb-card button.sb-primary {
+  border-color: #f8dca6;
+  background: linear-gradient(105deg, #f6dfa6, #c39658);
+  color: #23190e;
+}
+
+.firstLight button {
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+
+.firstLight button:hover {
+  transform: translateX(3px);
+}
+
+#messages div {
+  backdrop-filter: blur(6px);
+}
+
+#top,
+.plate,
+#inspect:not(:empty) {
+  backdrop-filter: blur(8px);
+}
+
+@media (max-width: 720px) {
+  #sb-help,
+  #sb-look {
+    left: 10px;
+    min-height: 36px;
+  }
+
+  #sb-look {
+    top: 132px;
+  }
+
+  #hud {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .firstLight button,
+  .firstLight button:hover {
+    transform: none;
+    transition: none;
+  }
+}

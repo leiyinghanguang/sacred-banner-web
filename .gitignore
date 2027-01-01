@@ -1,0 +1,6 @@
+# Publish hosting uploads media/data from __cursor/assets.
+# Original art/, audio/, and data/ stay tracked for GitHub Pages.
+__cursor/assets/
+art/
+audio/
+data/
