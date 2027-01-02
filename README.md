@@ -4,6 +4,13 @@
 
 **试玩地址**：https://leiyinghanguang.github.io/sacred-banner-web/
 
+## 网页版更新　大教堂的昼夜颂祷
+
+- [前往大教堂同祷](https://leiyinghanguang.github.io/sacred-banner-web/#chapel)。点主菜单里的同名按钮，国王会沿路走到祭台。在世界模式里，也可以自行走进大教堂或主教座堂。
+- 四位祭司从晨祷到守夜，轮流领祷、应和，赞美六日创造天地、坐在宝座上的主。彩窗的光渐暗时，烛火照亮祭台。
+- 祭台前按 E 或点「赴祭台同祷」，国王会俯身谢恩，为百姓祈求公义。走开或点「结束同祷」即可离开。
+- 祷声使用设备的中文朗读，可以单独关闭。没有合适的语音时可看字幕。翻开经书时祭司停声，合书后再接续。
+
 ## 网页版更新　阵前挑战与两翼追击
 
 - [从第二关新序幕开始](https://leiyinghanguang.github.io/sacred-banner-web/#elah) 或 [继续上次的检查点](https://leiyinghanguang.github.io/sacred-banner-web/#david)。歌利亚走到两军阵前，接连击败盾卫、长枪兵和剑士。这段原创剧情可以暂停或跳过。
