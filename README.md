@@ -4,6 +4,13 @@
 
 **试玩地址**：https://leiyinghanguang.github.io/sacred-banner-web/
 
+## 网页版更新　阵前挑战与两翼追击
+
+- [从第二关新序幕开始](https://leiyinghanguang.github.io/sacred-banner-web/#elah) 或 [继续上次的检查点](https://leiyinghanguang.github.io/sacred-banner-web/#david)。歌利亚走到两军阵前，接连击败盾卫、长枪兵和剑士。这段原创剧情可以暂停或跳过。
+- 扫罗带领的军队扩至 427 人。追击时可用兵牌或数字键 1 至 9 分别指挥大卫、中军与左右翼，分兵渡河、坚守或夺旗。
+- 自定义战场顶部新增「每牌上限」，可选 50、100、150、200 人，默认 100。同兵种超过上限会自动分队，主将与近卫保持一队。战场仍支持双方合计 2,000 人。
+- 横屏触控亲自操纵国王时，领地、近卫、生命体力和坐骑状态分行排列，给左侧摇杆留出空间。
+
 ## 网页版更新　以拉谷的王旗与城镇生活
 
 - [直达第二关「以拉谷的挑战」](https://leiyinghanguang.github.io/sacred-banner-web/#david)。已有检查点会接着玩。扫罗在两关中穿同一套王甲，桥头的战士换上南征的铜盔与圆盾，拉近镜头能看清面孔。
