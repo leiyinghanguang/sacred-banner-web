@@ -5069,6 +5069,14 @@ body #hud #veil #modal:has(.matchSetup){width:min(910px,94vw);max-width:none;max
  .warBook .briefing nav:has(>button:nth-child(11)){gap:4px}
  .warBook .briefing nav:has(>button:nth-child(11)) button{min-height:35px;padding-block:6px}
 }
+/* The last battle must stay above the sticky launch bar, including when
+   a deep link opens it before the player has scrolled the briefing. */
+@media(min-width:721px) and (min-height:571px){
+ .historyBook .briefing nav{
+   position:sticky;top:4px;max-height:calc(94dvh - 240px);overflow:auto;scrollbar-width:thin
+ }
+ .historyBook .briefing nav button{flex:none}
+}
 .warBook .shortGoal{display:none}
 @media(orientation:landscape) and (max-height:570px){
  .compactBook header{padding:7px 0}
